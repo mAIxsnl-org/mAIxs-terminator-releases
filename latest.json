@@ -1,11 +1,11 @@
 {
-  "version": "0.3.27",
-  "notes": "mAIxs Terminator 0.3.27: waak protect/tileCount (#113), versiebump (#114)",
+  "version": "0.3.28",
+  "notes": "mAIxs Terminator 0.3.28: tab-projectkleuren (#121), versiebump (#122)",
   "url": "https://github.com/mAIxsnl-org/mAIxs-terminator-releases/releases/latest",
   "platforms": {
     "darwin-arm64": {
-      "url": "https://github.com/mAIxsnl-org/mAIxs-terminator-releases/releases/download/v0.3.27/mAIxs-Terminator-0.3.27-arm64-mac.zip",
-      "sha256": "28df6d01cd80f13e590a36d92b14c32239b666d67bea709eb0b903d792386eb7",
+      "url": "https://github.com/mAIxsnl-org/mAIxs-terminator-releases/releases/download/v0.3.28/mAIxs-Terminator-0.3.28-arm64-mac.zip",
+      "sha256": "89c98cab04fc4a71099eb77f689b82f6a2aaac0ac00a6d90004273841724a7b8",
       "kind": "zip"
     }
   }
