@@ -1,11 +1,16 @@
 {
-  "version": "0.3.28",
-  "notes": "mAIxs Terminator 0.3.28: tab-projectkleuren (#121), versiebump (#122)",
+  "version": "0.3.29",
+  "notes": "",
   "url": "https://github.com/mAIxsnl-org/mAIxs-terminator-releases/releases/latest",
   "platforms": {
     "darwin-arm64": {
-      "url": "https://github.com/mAIxsnl-org/mAIxs-terminator-releases/releases/download/v0.3.28/mAIxs-Terminator-0.3.28-arm64-mac.zip",
-      "sha256": "89c98cab04fc4a71099eb77f689b82f6a2aaac0ac00a6d90004273841724a7b8",
+      "url": "https://github.com/mAIxsnl-org/mAIxs-terminator-releases/releases/download/v0.3.29/mAIxs-Terminator-0.3.29-arm64-mac.zip",
+      "sha256": "7a2b500c7d562c95ea5f70af4b1ce93da4a476b86c04d0811701ad5448f6bf2f",
+      "kind": "zip"
+    },
+    "darwin-x64": {
+      "url": "https://github.com/mAIxsnl-org/mAIxs-terminator-releases/releases/download/v0.3.29/mAIxs-Terminator-0.3.29-x64-mac.zip",
+      "sha256": "165d046866c70615b8991f9c69c6d918ff835b330356bf1c2a447c3dc1cf8005",
       "kind": "zip"
     }
   }
